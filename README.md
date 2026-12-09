@@ -17,9 +17,9 @@
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1254](https://github.com/etcd-io/website/pull/1254) in [etcd-io/website](https://github.com/etcd-io/website)
-2. 🗣 Commented on [#1254](https://github.com/etcd-io/website/pull/1254#issuecomment-7002829202) in [etcd-io/website](https://github.com/etcd-io/website)
-3. 💪 Opened PR [#1254](https://github.com/etcd-io/website/pull/1254) in [etcd-io/website](https://github.com/etcd-io/website)
-4. 🎉 Merged PR [#1253](https://github.com/etcd-io/website/pull/1253) in [etcd-io/website](https://github.com/etcd-io/website)
-5. 🗣 Commented on [#1253](https://github.com/etcd-io/website/pull/1253#issuecomment-6997663020) in [etcd-io/website](https://github.com/etcd-io/website)
+1. 🗣 Commented on [#1240](https://github.com/etcd-io/website/pull/1240#issuecomment-7537237622) in [etcd-io/website](https://github.com/etcd-io/website)
+2. 🗣 Commented on [#1257](https://github.com/etcd-io/website/pull/1257#issuecomment-7512705851) in [etcd-io/website](https://github.com/etcd-io/website)
+3. 🎉 Merged PR [#1254](https://github.com/etcd-io/website/pull/1254) in [etcd-io/website](https://github.com/etcd-io/website)
+4. 🗣 Commented on [#1254](https://github.com/etcd-io/website/pull/1254#issuecomment-7002829202) in [etcd-io/website](https://github.com/etcd-io/website)
+5. 💪 Opened PR [#1254](https://github.com/etcd-io/website/pull/1254) in [etcd-io/website](https://github.com/etcd-io/website)
 <!--END_SECTION:activity-->
