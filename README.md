@@ -17,9 +17,9 @@
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1240](https://github.com/etcd-io/website/pull/1240#issuecomment-7537237622) in [etcd-io/website](https://github.com/etcd-io/website)
-2. 🗣 Commented on [#1257](https://github.com/etcd-io/website/pull/1257#issuecomment-7512705851) in [etcd-io/website](https://github.com/etcd-io/website)
-3. 🎉 Merged PR [#1254](https://github.com/etcd-io/website/pull/1254) in [etcd-io/website](https://github.com/etcd-io/website)
-4. 🗣 Commented on [#1254](https://github.com/etcd-io/website/pull/1254#issuecomment-7002829202) in [etcd-io/website](https://github.com/etcd-io/website)
-5. 💪 Opened PR [#1254](https://github.com/etcd-io/website/pull/1254) in [etcd-io/website](https://github.com/etcd-io/website)
+1. 🗣 Commented on [#5793](https://github.com/kubernetes/enhancements/issues/5793#issuecomment-7585372001) in [kubernetes/enhancements](https://github.com/kubernetes/enhancements)
+2. 🗣 Commented on [#5237](https://github.com/kubernetes/enhancements/issues/5237#issuecomment-7585348013) in [kubernetes/enhancements](https://github.com/kubernetes/enhancements)
+3. 🗣 Commented on [#6361](https://github.com/kubernetes/enhancements/issues/6361#issuecomment-7585314338) in [kubernetes/enhancements](https://github.com/kubernetes/enhancements)
+4. 🗣 Commented on [#3157](https://github.com/kubernetes/enhancements/issues/3157#issuecomment-7585282610) in [kubernetes/enhancements](https://github.com/kubernetes/enhancements)
+5. 🗣 Commented on [#4563](https://github.com/kubernetes/enhancements/issues/4563#issuecomment-7585205886) in [kubernetes/enhancements](https://github.com/kubernetes/enhancements)
 <!--END_SECTION:activity-->
